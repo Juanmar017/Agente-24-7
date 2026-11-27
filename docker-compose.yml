@@ -1,0 +1,22 @@
+version: '3.8'
+
+services:
+  agente-24-7:
+    build: .
+    container_name: agente_autonomo_24_7
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+    environment:
+      - HOST=0.0.0.0
+      - PORT=8000
+      - DAILY_TOKEN_BUDGET=500000
+      - GEMINI_API_KEY=${GEMINI_API_KEY:-}
+      - OPENAI_API_KEY=${OPENAI_API_KEY:-}
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"

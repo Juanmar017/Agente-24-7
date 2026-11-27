@@ -1,0 +1,43 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Iniciar Agente en Segundo Plano",
+            "type": "shell",
+            "command": "python",
+            "args": ["main.py"],
+            "isBackground": true,
+            "problemMatcher": [],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "presentation": {
+                "reveal": "always",
+                "panel": "new"
+            }
+        },
+        {
+            "label": "Auditar Proyecto Actual con el Agente",
+            "type": "shell",
+            "command": "python",
+            "args": ["code_cli.py", "audit", "${workspaceFolder}"],
+            "problemMatcher": [],
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared"
+            }
+        },
+        {
+            "label": "Consultar Estado del Agente",
+            "type": "shell",
+            "command": "python",
+            "args": ["code_cli.py", "status"],
+            "problemMatcher": [],
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared"
+            }
+        }
+    ]
+}

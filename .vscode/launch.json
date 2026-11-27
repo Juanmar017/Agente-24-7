@@ -1,0 +1,21 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "▶️ Iniciar Agente 24/7 (Completo)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/main.py",
+            "console": "integratedTerminal",
+            "justMyCode": true
+        },
+        {
+            "name": "🧪 Ejecutar Prueba de Tareas (test_client.py)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/test_client.py",
+            "console": "integratedTerminal",
+            "justMyCode": true
+        }
+    ]
+}
